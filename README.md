@@ -77,6 +77,10 @@ Passionate Developer focused on building impactful digital experiences.
 <h2 align="center">My Contribution</h2>
 
 <p align="center">
+  <img src="https://count.getloli.com/@amankoli09?theme=booru-lewd&amp;padding=7&amp;offset=0&amp;align=top&amp;scale=1&amp;pixelated=1&amp;darkmode=auto" alt="Profile visitors" />
+</p>
+
+<p align="center">
   <a href="https://www.gitanimals.org/en_US?utm_medium=image&amp;utm_source=amankoli09&amp;utm_content=farm">
     <img src="https://render.gitanimals.org/farms/amankoli09" width="100%" alt="Aman Koli’s GitAnimals farm" />
   </a>
