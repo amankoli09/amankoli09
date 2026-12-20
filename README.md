@@ -74,32 +74,10 @@ Passionate Developer focused on building impactful digital experiences.
   <img src="https://komarev.com/ghpvc/?username=amankoli09&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<h2 align="center">My Contribution</h2>
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-</picture>
+<h2 align="center">My Contributions</h2>
 
-<div align="center">
-
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amankoli09&theme=react-dark" alt="Aman Koli's Contribution Graph" width="900">
-</a>
-
-<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=amankoli09&utm_content=farm">
-  <img src="https://render.gitanimals.org/farms/amankoli09" width="600" height="300" alt="Aman Koli’s GitAnimals farm" />
-</a>
-
-</div>
-
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=amankoli09" alt="amankoli09" /></a></p>
+<p align="center">
+  <a href="https://github.com/amankoli09#contributions">
+    <img src="./assets/contributions.svg" width="100%" alt="GitHub contributions over the last 365 days" />
+  </a>
+</p>
