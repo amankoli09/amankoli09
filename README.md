@@ -16,38 +16,71 @@ Passionate Developer focused on building impactful digital experiences.
 **Building. Exploring. Innovating.** 
 
 <h3>🛠️ Tech Stack</h3>
+
+<h4>Languages</h4>
 <p align="left">
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript"/>
-<img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Stellar-000000?style=flat-square&logo=stellar&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-D4A900?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-555555?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
 </p>
 
-<h3>🎨 UI / UX</h3>
-
+<h4>Frontend</h4>
 <p align="left">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
+</p>
+<p>Responsive web design · State management · API integration</p>
+
+<h4>Backend</h4>
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-404040?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/REST%20APIs-3676A8?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JWT-683C8C?style=flat-square" alt="JWT" />
+</p>
+<p>JWT authentication</p>
+
+<h4>Databases</h4>
+<p align="left">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MongoDB%20Atlas-00684A?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB Atlas" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
 </p>
 
-<h3>⚙️ Tools</h3>
-
+<h4>Web3 &amp; Blockchain</h4>
 <p align="left">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Netlify-00E6DB?style=flat-square&logo=netlify&logoColor=black&labelColor=00E6DB"/>
-<img src="https://img.shields.io/badge/Render-FF69B4?style=flat-square&logo=render&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Stellar-000000?style=flat-square&amp;logo=stellar&amp;logoColor=white" alt="Stellar" />
+  <img src="https://img.shields.io/badge/Soroban-5446A8?style=flat-square" alt="Soroban" />
+  <img src="https://img.shields.io/badge/Stellar%20SDK-343A40?style=flat-square" alt="Stellar SDK" />
+  <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC" />
+  <img src="https://img.shields.io/badge/dApps-6B46C1?style=flat-square" alt="dApps" />
+</p>
+<p>Soroban smart contracts · Wallet development and integration · Transaction construction and signing<br />
+Freighter · xBull · Lobstr · Solar</p>
+
+<h4>Developer Tools</h4>
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Render-5250C4?style=flat-square&amp;logo=render&amp;logoColor=white" alt="Render" />
+</p>
+<p>CI/CD · Pull requests · Code reviews</p>
+
+<h4>Design</h4>
+<p align="left">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&amp;logo=figma&amp;logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&amp;logo=canva&amp;logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&amp;logo=blender&amp;logoColor=white" alt="Blender" />
 </p>
 
 <div align="center">
