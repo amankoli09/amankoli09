@@ -71,7 +71,7 @@ Passionate Developer focused on building impactful digital experiences.
 
 <br>
 <p align="center">
-  <img src="https://count.getloli.com/@amankoli09?theme=booru-lewd&amp;padding=7&amp;offset=0&amp;align=top&amp;scale=1&amp;pixelated=1&amp;darkmode=auto" alt="Profile visitors" />
+  <img src="https://count.getloli.com/@amankoli09?theme=booru-lewd&amp;padding=4&amp;offset=0&amp;align=top&amp;scale=1&amp;pixelated=1&amp;darkmode=auto" alt="Profile visitors" />
 </p>
 
 <h2 align="center">My Contribution</h2>
