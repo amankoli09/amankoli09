@@ -74,10 +74,10 @@ Passionate Developer focused on building impactful digital experiences.
   <img src="https://komarev.com/ghpvc/?username=amankoli09&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<h2 align="center">My Contributions</h2>
+<h2 align="center">My Contribution</h2>
 
 <p align="center">
-  <a href="https://github.com/amankoli09#contributions">
-    <img src="./assets/contributions.svg" width="100%" alt="GitHub contributions over the last 365 days" />
+  <a href="https://www.gitanimals.org/en_US?utm_medium=image&amp;utm_source=amankoli09&amp;utm_content=farm">
+    <img src="https://render.gitanimals.org/farms/amankoli09" width="100%" alt="Aman Koli’s GitAnimals farm" />
   </a>
 </p>
