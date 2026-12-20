@@ -71,14 +71,10 @@ Passionate Developer focused on building impactful digital experiences.
 
 <br>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amankoli09&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
+  <img src="https://count.getloli.com/@amankoli09?theme=booru-lewd&amp;padding=7&amp;offset=0&amp;align=top&amp;scale=1&amp;pixelated=1&amp;darkmode=auto" alt="Profile visitors" />
 </p>
 
 <h2 align="center">My Contribution</h2>
-
-<p align="center">
-  <img src="https://count.getloli.com/@amankoli09?theme=booru-lewd&amp;padding=7&amp;offset=0&amp;align=top&amp;scale=1&amp;pixelated=1&amp;darkmode=auto" alt="Profile visitors" />
-</p>
 
 <p align="center">
   <a href="https://www.gitanimals.org/en_US?utm_medium=image&amp;utm_source=amankoli09&amp;utm_content=farm">
