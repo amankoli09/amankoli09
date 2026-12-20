@@ -96,10 +96,9 @@ Passionate Developer focused on building impactful digital experiences.
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=amankoli09&theme=react-dark" alt="Aman Koli's Contribution Graph" width="900">
 </a>
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amankoli09&theme=solarized)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amankoli09&theme=transparent)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=amankoli09&theme=transparent)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amankoli09&theme=solarized&utcOffset=5.3)
+<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=amankoli09&utm_content=farm">
+  <img src="https://render.gitanimals.org/farms/amankoli09" width="600" height="300" alt="Aman Koli’s GitAnimals farm" />
+</a>
 
 </div>
 
